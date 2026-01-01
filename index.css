@@ -1,0 +1,18 @@
+.translate{
+background-color: aqua;
+transform: translate(50px,100px);
+width: 300px;
+}
+.rotate{
+background-color: chartreuse;
+transform: rotate(55deg);
+width: 300px;
+}
+.normal{
+background-color: aqua;
+width: 300px;
+}
+.before{
+width: 300px;
+background-color: chartreuse;
+}
